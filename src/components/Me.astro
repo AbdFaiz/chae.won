@@ -1,0 +1,151 @@
+<section
+    id="me"
+    class="relative w-full min-h-screen bg-[#000] py-40 flex items-center justify-center overflow-hidden group/me"
+>
+    <div
+        class="absolute inset-0 overflow-hidden opacity-[0.03] pointer-events-none select-none"
+    >
+        <div class="flex flex-col gap-0 leading-none">
+            {
+                Array(10)
+                    .fill(0)
+                    .map(() => (
+                        <span class="text-[15vw] font-black uppercase tracking-[-0.05em] whitespace-nowrap text-white animate-marquee-fast">
+                            DEVELOPER DEVELOPER DEVELOPER DEVELOPER DEVELOPER
+                        </span>
+                    ))
+            }
+        </div>
+    </div>
+
+    <div class="relative z-10 w-full max-w-[1600px] px-6">
+        <div class="mb-32">
+            <h2
+                class="text-white text-[15vw] md:text-[12vw] font-[1000] leading-[0.7] uppercase tracking-tighter transition-all duration-700 group-hover/me:tracking-[-0.08em]"
+            >
+                <span
+                    class="text-transparent outline-text-white-bold italic group-hover/me:text-emerald-500 transition-all duration-1000"
+                    >FAIZ.</span
+                >
+            </h2>
+            <div class="mt-8 flex items-center gap-6">
+                <div class="h-[2px] w-20 bg-emerald-500"></div>
+                <p
+                    class="text-white/40 font-mono text-[10px] md:text-xs uppercase tracking-[0.5em]"
+                >
+                    Want to know me?
+                </p>
+            </div>
+        </div>
+
+        <div
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-0 border border-white/10"
+        >
+            <a
+                href="https://github.com/fatih"
+                target="_blank"
+                class="group/link relative p-12 border-b md:border-b-0 md:border-r border-white/10 overflow-hidden transition-colors hover:bg-white"
+            >
+                <span
+                    class="relative z-10 text-emerald-500 font-mono text-xs group-hover/link:text-black"
+                    >01_</span
+                >
+                <h3
+                    class="relative z-10 text-white text-4xl font-black uppercase mt-4 group-hover/link:text-black group-hover/link:translate-x-2 transition-all"
+                >
+                    GitHub
+                </h3>
+                <span
+                    class="absolute -right-4 -bottom-4 text-white/[0.03] text-8xl font-black group-hover/link:text-black/5 transition-colors"
+                    >GH</span
+                >
+            </a>
+
+            <a
+                href="https://linkedin.com/in/fatih"
+                target="_blank"
+                class="group/link relative p-12 border-b md:border-b-0 md:border-r border-white/10 overflow-hidden transition-colors hover:bg-emerald-500"
+            >
+                <span
+                    class="relative z-10 text-emerald-500 font-mono text-xs group-hover/link:text-black"
+                    >02_</span
+                >
+                <h3
+                    class="relative z-10 text-white text-4xl font-black uppercase mt-4 group-hover/link:text-black group-hover/link:translate-x-2 transition-all"
+                >
+                    LinkedIn
+                </h3>
+                <span
+                    class="absolute -right-4 -bottom-4 text-white/[0.03] text-8xl font-black group-hover/link:text-black/5 transition-colors"
+                    >LN</span
+                >
+            </a>
+
+            <a
+                href="https://instagram.com/fatih"
+                target="_blank"
+                class="group/link relative p-12 border-b md:border-b-0 md:border-r border-white/10 overflow-hidden transition-colors hover:bg-white"
+            >
+                <span
+                    class="relative z-10 text-emerald-500 font-mono text-xs group-hover/link:text-black"
+                    >03_</span
+                >
+                <h3
+                    class="relative z-10 text-white text-4xl font-black uppercase mt-4 group-hover/link:text-black group-hover/link:translate-x-2 transition-all"
+                >
+                    Instagram
+                </h3>
+                <span
+                    class="absolute -right-4 -bottom-4 text-white/[0.03] text-8xl font-black group-hover/link:text-black/5 transition-colors"
+                    >IG</span
+                >
+            </a>
+
+            <a
+                href="mailto:fatih@example.com"
+                class="group/link relative p-12 overflow-hidden transition-colors hover:bg-emerald-500"
+            >
+                <span
+                    class="relative z-10 text-emerald-500 font-mono text-xs group-hover/link:text-black"
+                    >04_</span
+                >
+                <h3
+                    class="relative z-10 text-white text-4xl font-black uppercase mt-4 group-hover/link:text-black group-hover/link:translate-x-2 transition-all"
+                >
+                    Email
+                </h3>
+                <span
+                    class="absolute -right-4 -bottom-4 text-white/[0.03] text-8xl font-black group-hover/link:text-black/5 transition-colors"
+                    >EM</span
+                >
+            </a>
+        </div>
+    </div>
+</section>
+
+<style>
+    .outline-text-white-bold {
+        -webkit-text-stroke: 2px white;
+        color: transparent;
+    }
+
+    @keyframes marquee-fast {
+        0% {
+            transform: translateX(0);
+        }
+        100% {
+            transform: translateX(-30%);
+        }
+    }
+
+    .animate-marquee-fast {
+        animation: marquee-fast 10s linear infinite;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 768px) {
+        h2 {
+            font-size: 20vw !important;
+        }
+    }
+</style>
