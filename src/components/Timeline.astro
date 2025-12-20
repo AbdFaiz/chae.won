@@ -1,77 +1,104 @@
 ---
+import ImgProduce from "../assets/hero.jpg"; // Ganti sesuai path foto lo
+import ImgIzone from "../assets/hero.jpg";
+import ImgSserafim from "../assets/hero.jpg";
+import ImgZenith from "../assets/hero.jpg";
+
 const timelineData = [
   {
     year: "2018",
     title: "THE GENESIS",
-    desc: "A QUIET ENTRY THAT WOULD SOON CHANGE EVERYTHING. THE FIRST GLIMPSE OF A STAR IN THE MAKING.",
-    tag: "SUBJECT: PRODUCE_48"
+    desc: "A QUIET ENTRY THAT WOULD SOON CHANGE EVERYTHING. THE FIRST GLIMPSE OF A STAR IN THE MAKING THROUGH THE SURVIVAL PROTOCOL.",
+    tag: "SUBJECT: PRODUCE_48",
+    img: ImgProduce
+  },
+  {
+    year: "2018-21",
+    title: "COLOR_EYE",
+    desc: "THE FORMATION OF IZ*ONE. CAPTURING THE GLOBAL IMAGINATION WITH HARMONY AND UNMATCHED VISUAL PRECISION.",
+    tag: "SUBJECT: IZ*ONE",
+    img: ImgIzone
   },
   {
     year: "2022",
-    title: "FEARLESS TRANSFORMATION",
-    desc: "REDEFINING THE BOUNDARIES OF K-POP. A BOLD EVOLUTION INTO THE LEADER WE ADMIRE TODAY.",
-    tag: "SUBJECT: LE_SSERAFIM"
+    title: "FEARLESS TRANS.",
+    desc: "REDEFINING THE BOUNDARIES OF K-POP. A BOLD EVOLUTION INTO THE LEADER WE ADMIRE TODAY. NO BACKING DOWN.",
+    tag: "SUBJECT: LE_SSERAFIM",
+    img: ImgSserafim
   },
   {
     year: "2024",
     title: "GLOBAL ZENITH",
     desc: "COMMANDING INTERNATIONAL STAGES WITH AN AURA THAT IS BOTH POWERFUL AND AUTHENTICALLY PURE.",
-    tag: "STATUS: PRESENT"
+    tag: "STATUS: PRESENT",
+    img: ImgZenith
   }
 ];
 ---
 
-<div id="timeline" class="relative w-full bg-[#050505] py-40 md:py-64 border-t border-white/5 overflow-hidden">
+<div id="timeline" class="relative w-full bg-[#050505] py-40 md:py-64 border-t border-white/5">
   
   <div class="absolute top-0 right-0 p-10 opacity-5 pointer-events-none select-none">
     <span class="text-[30vw] font-black uppercase leading-none italic">ERA</span>
   </div>
 
-  <div class="max-w-[1600px] mx-auto px-6 relative z-10">
+  <div class="max-w-350 mx-auto px-6 relative z-10">
     
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 md:gap-20">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 md:gap-20 items-start">
       
-      <div class="md:col-span-4 md:sticky md:top-40 h-fit space-y-12">
-        <div class="space-y-4">
-          <div class="flex items-center gap-4">
-             <div class="w-12 h-[2px] bg-emerald-500"></div>
-             <span class="text-emerald-500 text-[10px] tracking-[0.8em] uppercase block">Chronicle</span>
-          </div>
-          <h2 class="text-white text-7xl md:text-9xl font-[1000] tracking-tighter uppercase leading-[0.8]">
-            PATH<br/><span class="text-transparent outline-text-white-thin">LOGS</span>
-          </h2>
-        </div>
-        
-        <div class="border-l-2 border-emerald-900 pl-6 space-y-4">
-            <p class="text-neutral-500 text-[10px] font-mono leading-relaxed uppercase tracking-[0.2em]">
-                Systematic archival of professional evolution. <br/>
-                Data_Point: 2018-2025
-            </p>
-        </div>
+  <div class="lg:col-span-4 lg:sticky top-10 md:top-40 z-20 h-fit space-y-12">
+    <div class="space-y-4">
+      <div class="flex items-center gap-4">
+         <div class="w-12 h-0.5 bg-emerald-500"></div>
+         <span class="text-emerald-500 text-[10px] tracking-[0.8em] uppercase block">Chronicle</span>
       </div>
+      <h2 class="text-white text-7xl md:text-9xl font-[1000] tracking-tighter uppercase leading-[0.8]">
+        PATH<br/><span class="text-transparent outline-text-white-thin">LOGS</span>
+      </h2>
+    </div>
+    
+    <div class="border-l-2 border-emerald-900 pl-6 space-y-4">
+        <p class="text-neutral-500 text-[10px] font-mono leading-relaxed uppercase tracking-[0.2em]">
+            Systematic archival of professional evolution. <br/>
+            Data_Point: 2018-2025
+        </p>
+    </div>
+  </div>
 
       <div class="lg:col-span-8 space-y-40 md:space-y-64">
         {timelineData.map((item, i) => (
           <div class="group relative">
-            <div class="absolute -top-20 -left-10 text-white/[0.03] text-[15vw] font-black italic select-none pointer-events-none group-hover:text-emerald-500/[0.05] transition-all duration-1000">
+            <div class="absolute -top-20 -left-10 text-white/3 text-[15vw] font-black italic select-none pointer-events-none group-hover:text-emerald-500/5 transition-all duration-1000 uppercase">
                 {item.year}
             </div>
 
             <div class="relative z-10 flex flex-col md:flex-row gap-8 md:gap-16">
               <div class="flex flex-col items-center">
                  <div class="w-4 h-4 bg-emerald-500 border-4 border-black group-hover:scale-150 transition-transform"></div>
-                 <div class="w-[1px] h-full bg-emerald-900 group-hover:bg-emerald-500 transition-colors"></div>
+                 <div class="w-px h-full bg-emerald-900 group-hover:bg-emerald-500 transition-colors"></div>
               </div>
 
-              <div class="space-y-6 pb-10">
+              <div class="flex-1 space-y-6 pb-10">
                 <span class="inline-block bg-emerald-500/10 text-emerald-500 px-3 py-1 font-mono text-[9px] tracking-widest uppercase border border-emerald-500/20">
                   {item.tag}
                 </span>
                 
-                <div class="space-y-2">
-                  <h3 class="text-white text-5xl md:text-7xl font-[1000] tracking-tighter uppercase leading-none group-hover:skew-x-[-6deg] transition-transform duration-500">
+                <div class="space-y-4">
+                  <h3 class="text-white text-5xl md:text-7xl font-[1000] tracking-tighter uppercase leading-none group-hover:-skew-x-6 transition-transform duration-500">
                     {item.title}
                   </h3>
+                  
+                  <div class="relative w-full md:w-[80%] aspect-video overflow-hidden border border-white/10 grayscale group-hover:grayscale-0 group-hover:border-emerald-500/50 transition-all duration-700">
+                     <img 
+                        src={item.img.src} 
+                        class="w-full h-full object-cover scale-110 group-hover:scale-100 transition-transform duration-1000" 
+                        alt={item.title}
+                     />
+                     <div class="absolute bottom-2 right-2 bg-black/80 px-2 py-1 text-[8px] font-mono text-emerald-500">
+                        IMG_REF_{item.year}
+                     </div>
+                  </div>
+
                   <div class="text-white/20 font-mono text-2xl uppercase italic">— PHASE_0{i + 1}</div>
                 </div>
 
@@ -80,7 +107,7 @@ const timelineData = [
                 </p>
 
                 <div class="flex items-center gap-4 opacity-10 group-hover:opacity-100 transition-opacity">
-                    <div class="h-[1px] w-full bg-white"></div>
+                    <div class="h-px w-full bg-white"></div>
                     <span class="text-[10px] font-mono text-white whitespace-nowrap">EXT_REF_0{i+1}</span>
                 </div>
               </div>

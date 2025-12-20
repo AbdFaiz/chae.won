@@ -31,14 +31,9 @@ export default function Navbar() {
 
           {/* LOGO */}
           <a href="/" className="relative z-110 group h-8 overflow-hidden">
-            <div className="group-hover:-translate-y-full transition-transform duration-500 ease-expo">
               <span className="text-2xl md:text-3xl font-[1000] uppercase tracking-tighter text-white block">
                 CHAE<span className="text-emerald-500 italic">WON</span>
               </span>
-              <span className="text-2xl md:text-3xl font-[1000] uppercase tracking-tighter text-emerald-500 block italic">
-                KIM<span className="text-white italic">_0801</span>
-              </span>
-            </div>
           </a>
 
           {/* THE UNIVERSAL TOGGLE */}
@@ -58,7 +53,7 @@ export default function Navbar() {
       </nav>
 
       {/* THE BRUTAL OVERLAY MENU */}
-      <div className={`fixed inset-0 z-105 bg-[#030303] transition-all duration-1000 ease-[cubic-bezier(0.85,0,0.15,1)] ${isOpen ? 'translate-y-0' : '-translate-y-full'
+      <div className={`fixed inset-0 z-105 bg-[#030303] transition-all duration-1000 ease-[cubic-bezier(0.85,0,0.15,1)] ${isOpen ? 'translate-y-0' : '-translate-y-300'
         }`}>
 
         <div className="absolute bottom-10 right-10 pointer-events-none hidden md:block">
