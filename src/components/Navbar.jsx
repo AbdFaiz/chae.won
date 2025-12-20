@@ -62,7 +62,7 @@ export default function Navbar() {
         }`}>
 
         <div className="absolute bottom-10 right-10 pointer-events-none hidden md:block">
-          <span className="text-[10vw] font-black text-white/2 uppercase italic leading-none">ARCHIVE</span>
+          <span className="text-[10vw] font-black text-white/2 uppercase italic leading-none">CHAEWON</span>
         </div>
 
         <div className="h-full flex flex-col justify-center px-6 md:px-32 lg:px-64">
@@ -81,12 +81,12 @@ export default function Navbar() {
                     <div className="relative overflow-hidden flex flex-col h-15 md:h-[8vw] lg:h-[7vw]">
 
                       {/* ORIGINAL TEXT */}
-                      <span className="flex items-center text-4xl md:text-[5vw] font-[1000] uppercase tracking-tighter text-white transition-transform duration-700 ease-expo group-hover:-translate-y-full min-h-full">
+                      <span className="flex items-center text-4xl md:text-[5vw] font-[1000] uppercase tracking-tighter text-white transition-transform duration-500 ease-expo group-hover:-translate-y-full min-h-full">
                         {link.name}
                       </span>
 
                       {/* HOVER TEXT: Benar-benar nempel di bawah teks original */}
-                      <span className="absolute top-full left-0 flex items-center text-4xl md:text-[5vw] font-[1000] uppercase tracking-tighter text-emerald-500 transition-transform duration-700 ease-expo group-hover:-translate-y-full min-h-full">
+                      <span className="absolute top-full left-0 flex items-center text-4xl md:text-[5vw] font-[1000] uppercase tracking-tighter text-emerald-500 transition-transform duration-500 ease-expo group-hover:-translate-y-full min-h-full">
                         {link.name}
                       </span>
                     </div>
